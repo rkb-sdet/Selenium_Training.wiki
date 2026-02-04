@@ -1,0 +1,25 @@
+<html><head></head><body><h2>📘 Maven Build Lifecycle (Study Notes)</h2><hr><h2>🔹 What is Maven Build Lifecycle?</h2><ul><li><p>Maven is a <strong>build automation tool</strong>.</p></li><li><p>It follows a <strong>build lifecycle</strong>, which is a sequence of phases used to:</p><ul><li><p>Validate project</p></li><li><p>Compile code</p></li><li><p>Run tests</p></li><li><p>Create build package</p></li><li><p>Install or deploy application</p></li></ul></li></ul><p>👉 Lifecycle = Step-by-step process to build and distribute software.</p><hr><h2>🔹 Why Maven Build Lifecycle is Important?</h2><p>Maven automates:</p><ul><li><p>Project validation</p></li><li><p>Compilation</p></li><li><p>Unit testing</p></li><li><p>Packaging</p></li><li><p>Deployment</p></li></ul><p>➡ Developers don’t need to manually perform these steps.</p><hr><h2>🔹 Major Maven Build Lifecycle Phases</h2><hr><h2>✅ 1. Validate Phase</h2><h3>✔ Purpose</h3><ul><li><p>Validates project structure and configuration.</p></li></ul><h3>✔ Checks:</h3><ul><li><p>Correct folder structure</p></li><li><p>Presence of <code inline="">pom.xml</code></p></li><li><p>Required project information</p></li></ul><h3>✔ Command:</h3><pre><code>mvn validate
+</code></pre><h3>✔ Result:</h3><ul><li><p>If project structure is correct → Build Success</p></li><li><p>If structure is incorrect → Build Failure</p></li></ul><hr><h2>✅ 2. Compile Phase</h2><h3>✔ Purpose</h3><ul><li><p>Compiles source code.</p></li></ul><h3>✔ Checks:</h3><ul><li><p>Syntax errors</p></li><li><p>Compilation errors</p></li></ul><h3>✔ Command:</h3><pre><code>mvn compile
+</code></pre><h3>✔ Result:</h3><ul><li><p>Converts Java code into <code inline="">.class</code> files.</p></li></ul><hr><h2>✅ 3. Test Phase</h2><h3>✔ Purpose</h3><ul><li><p>Runs <strong>unit test cases</strong>.</p></li></ul><h3>✔ What Happens:</h3><ol><li><p>Compiles source code</p></li><li><p>Compiles test code</p></li><li><p>Executes test cases</p></li></ol><h3>✔ Command:</h3><pre><code>mvn test
+</code></pre><h3>✔ Output:</h3><ul><li><p>Shows:</p><ul><li><p>Number of tests executed</p></li><li><p>Failures</p></li><li><p>Errors</p></li><li><p>Skipped tests</p></li></ul></li></ul><hr><h3>✔ Important Note</h3><p>If ANY test fails:</p><ul><li><p>Build will fail</p></li><li><p>Application will not proceed to deployment</p></li></ul><p>👉 Ensures code quality.</p><hr><h2>✅ 4. Package Phase</h2><h3>✔ Purpose</h3><ul><li><p>Creates executable build file.</p></li></ul><h3>✔ Output Formats:</h3><ul><li><p>JAR file</p></li><li><p>WAR file</p></li></ul><h3>✔ Command:</h3><pre><code>mvn package
+</code></pre><h3>✔ What Happens:</h3><ul><li><p>Compiles code</p></li><li><p>Runs tests</p></li><li><p>Generates build file</p></li><li><p>Stores build inside:</p></li></ul><pre><code>target/ folder
+</code></pre><hr><h2>✅ 5. Clean Phase</h2><h3>✔ Purpose</h3><ul><li><p>Removes generated build files.</p></li></ul><h3>✔ Command:</h3><pre><code>mvn clean
+</code></pre><h3>✔ Removes:</h3><ul><li><p><code inline="">target</code> folder</p></li><li><p>Temporary build files</p></li></ul><p>👉 Useful before creating fresh build.</p><hr><h2>✅ 6. Install Phase</h2><h3>✔ Purpose</h3><ul><li><p>Installs build package into <strong>local Maven repository</strong>.</p></li></ul><h3>✔ Command:</h3><pre><code>mvn install
+</code></pre><h3>✔ Benefit:</h3><ul><li><p>Other local projects can use this build.</p></li></ul><hr><h2>✅ 7. Deploy Phase</h2><h3>✔ Purpose</h3><ul><li><p>Deploys build to:</p><ul><li><p>Production server</p></li><li><p>Remote repository</p></li></ul></li></ul><h3>✔ Command:</h3><pre><code>mvn deploy
+</code></pre><p>👉 Mostly used in CI/CD pipelines.</p><hr><h2>🔹 Maven Lifecycle Execution Rule ⭐</h2><p>👉 When a phase is executed, Maven automatically executes all previous phases.</p><h3>✔ Example</h3><pre><code>mvn test
+</code></pre><p>Execution Order:</p><pre><code>Validate → Compile → Test
+</code></pre><hr><pre><code>mvn package
+</code></pre><p>Execution Order:</p><pre><code>Validate → Compile → Test → Package
+</code></pre><hr><h2>🔹 Example Workflow</h2><h3>Step 1:</h3><p>Developer writes code.</p><h3>Step 2:</h3><p>Run:</p><pre><code>mvn test
+</code></pre><p>➡ Checks code quality.</p><h3>Step 3:</h3><p>Run:</p><pre><code>mvn package
+</code></pre><p>➡ Creates distributable file.</p><h3>Step 4:</h3><p>Run:</p><pre><code>mvn install
+</code></pre><p>➡ Stores build locally.</p><h3>Step 5:</h3><p>Run:</p><pre><code>mvn deploy
+</code></pre><p>➡ Deploys to server.</p><hr><h2>🔹 Maven Project Folder Usage</h2>
+Folder | Purpose
+-- | --
+src/main | Application code
+src/test | Unit testing code
+target | Build output files
+
+<hr><h2>🚀 Bonus Practical Tips</h2><h3>✔ Always run:</h3><pre><code>mvn clean install
+</code></pre><p>👉 This:</p><ul><li><p>Removes old builds</p></li><li><p>Creates fresh build</p></li><li><p>Installs project locally</p></li></ul><hr><h3>✔ Use <code inline="">mvn test</code> frequently</h3><p>➡ Helps catch bugs early.</p><hr></body></html>
