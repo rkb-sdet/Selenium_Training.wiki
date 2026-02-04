@@ -6,12 +6,15 @@
 </code></pre><p>TestNG is responsible for:</p><ul><li><p>Managing test scripts</p></li><li><p>Executing test cases</p></li><li><p>Handling test data</p></li><li><p>Generating reports with logs</p></li></ul><hr><h2>🔹 Applications / Uses of TestNG</h2><hr><h3>✅ 1. Report Generation</h3><ul><li><p>Automatically generates <strong>HTML reports</strong></p></li><li><p>Shows:</p><ul><li><p>Passed test cases</p></li><li><p>Failed test cases</p></li><li><p>Error messages</p></li><li><p>Execution details</p></li></ul></li></ul><p>👉 Helps stakeholders review test results easily.</p><hr><h3>✅ 2. Batch Test Execution</h3><ul><li><p>Execute <strong>multiple test cases in one run</strong></p></li><li><p>No need to run tests individually.</p></li></ul><hr><h3>✅ 3. Execute Specific Test Cases</h3><ul><li><p>Run selected test cases only.</p></li><li><p>Useful for:</p><ul><li><p>Smoke testing</p></li><li><p>Regression testing</p></li><li><p>Sanity testing</p></li><li><p>Build Validation Testing</p></li></ul></li></ul><hr><h3>✅ 4. Prerequisite / Setup Execution</h3><ul><li><p>Allows execution of setup code before tests run.</p></li></ul><p>Example:</p><ul><li><p>Database connection setup</p></li><li><p>Login execution</p></li><li><p>Test environment configuration</p></li></ul><hr><h3>✅ 5. Easy Test Case Coding</h3><ul><li><p>Provides built-in <strong>validators (Assertions)</strong></p></li><li><p>Developers focus only on business logic.</p></li><li><p>Reduces coding complexity.</p></li></ul><hr><h3>✅ 6. Exception Handling</h3><ul><li><p>Captures exceptions automatically.</p></li><li><p>Displays error details in reports.</p></li><li><p>Helps identify failure reasons quickly.</p></li></ul><hr><h3>✅ 7. Parallel Test Execution</h3><ul><li><p>Executes multiple test cases simultaneously.</p></li><li><p>Reduces execution time significantly.</p></li></ul><p>Example:</p><ul><li><p>5000 test cases take 2 hours sequentially</p></li><li><p>Parallel execution can reduce time drastically</p></li></ul><hr><h3>✅ 8. Test Execution Order Control</h3><ul><li><p>Allows execution of test cases in a defined order.</p></li><li><p>Useful when tests depend on other tests.</p></li></ul><p>Example:</p><pre><code>Login Test → Profile Test → Logout Test
 </code></pre><hr><h3>✅ 9. Data Driven Testing Support</h3><ul><li><p>Execute same test case with multiple data sets.</p></li><li><p>Improves test coverage.</p></li><li><p>Reduces duplicate test scripts.</p></li></ul><hr><h3>✅ 10. Command Line Execution</h3><ul><li><p>Allows test execution via command line.</p></li><li><p>Supports cross-platform execution:</p><ul><li><p>Windows</p></li><li><p>Linux</p></li><li><p>Mac</p></li></ul></li></ul><hr><h3>✅ 11. Jenkins Integration</h3><ul><li><p>Easily integrates with CI/CD tools like Jenkins.</p></li><li><p>Supports automated testing during build pipeline.</p></li></ul><hr><h2>🔹 Real-Time Automation Flow with TestNG</h2><pre><code>Write Automation Script → Provide Test Data → Execute via TestNG → Generate Reports
 </code></pre><hr><h2>⭐ Key Takeaways</h2><ul><li><p>TestNG is a powerful test execution framework.</p></li><li><p>Works with Selenium, Rest Assured, and other automation tools.</p></li><li><p>Provides reporting, execution control, and data handling.</p></li><li><p>Supports parallel execution and CI/CD integration.</p></li></ul><hr><h2>💡 Interview Tip</h2><p>👉 Difference Between JUnit and TestNG:</p>
-Feature | JUnit | TestNG
--- | -- | --
-Flexibility | Less | More
-Parallel Execution | Limited | Strong Support
-Reporting | Basic | Advanced
-Test Configuration | Limited | Highly Configurable
-Data Driven Testing | Limited | Excellent Support
+<table>
+<tr>
+<td><b>Feature</b></td><td><b>JUnit</b></td><td><b>TestNG</b></td>
+</tr>
+<tr><td>Flexibility</td><td>Less</td><td>More</td></tr>
+<tr><td>Parallel Execution</td><td>Limited</td><td>Strong Support</td></tr>
+<tr><td>Reporting</td><td>Basic</td><td>Advanced</td></tr>
+<tr><td>Test Configuration</td><td>Limited</td><td>Highly Configurable</td></tr>
+<tr><td>Data Driven Testing</td><td>Limited</td><td>Excellent Support</td></tr>
+</table>
 
 <hr><h2>🚀 Bonus Practical Tip</h2><p>👉 In real automation frameworks:</p><ul><li><p>Selenium → Writing test scripts</p></li><li><p>TestNG → Managing execution and reporting</p></li><li><p>Maven → Managing dependencies and build</p></li><li><p>Jenkins → Running tests in CI/CD pipeline</p></li></ul><hr></body></html>
