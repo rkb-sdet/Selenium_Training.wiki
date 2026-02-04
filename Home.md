@@ -3,3 +3,4 @@
 > **[68. Configure Maven on Windows Machine](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-68.-Configure-Maven-on-Windows-Machine)** <br/> 
 > **69. Configure Maven on Windows Machine : Text Direction** <br/>
 > **[72. Generate First Maven Project From Maven CLI](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-72.-Generate-First-Maven-Project-From-Maven-CLI)**
+> **[73. Maven Build Life Cycle](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-73.-Maven-Build-Life-Cycle)**
