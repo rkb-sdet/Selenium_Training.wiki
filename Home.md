@@ -7,7 +7,7 @@
 > **[74. POM.xml File in Maven Project](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-74.-POM.xml-File-in-Maven-Project)** <br/><br/><br/>
 
 ### Section 12: TestNG Framework - Test Management
-> **[75. TestNG Introduction](url)** <br/>
+> **[75. TestNG Introduction](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-12-:-75.-TestNG-Introduction)** <br/>
 > **[76. Install TestNG in Eclipse](url)** <br/>
 > **[77. Project Code Location | Download Code](url)** <br/>
 > **[78. TestNG Annotations Introduction](url)** <br/>
