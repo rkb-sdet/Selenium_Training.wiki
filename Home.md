@@ -4,3 +4,4 @@
 > **69. Configure Maven on Windows Machine : Text Direction** <br/>
 > **[72. Generate First Maven Project From Maven CLI](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-72.-Generate-First-Maven-Project-From-Maven-CLI)** <br/> 
 > **[73. Maven Build Life Cycle](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-73.-Maven-Build-Life-Cycle)** <br/>
+> **[74. POM.xml File in Maven Project](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-11-:-74.-POM.xml-File-in-Maven-Project)**
