@@ -10,5 +10,5 @@
 > **[75. TestNG Introduction](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-12-:-75.-TestNG-Introduction)** <br/>
 > **[76. Install TestNG in Eclipse](url)** <br/>
 > **[77. Project Code Location | Download Code](url)** <br/>
-> **[78. TestNG Annotations Introduction](url)** <br/>
+> **[78. TestNG Annotations Introduction](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-12-:-78.-TestNG-Annotations-Introduction)** <br/>
 > **[79. IMPORTANT : Fix "slf4j/LoggerFactory" Error in TestNG Execution](https://github.com/rkb-sdet/Selenium_Training/wiki/Section-12-:-79.-IMPORTANT-:-Fix-%22slf4j-LoggerFactory%22-Error-in-TestNG-Execution)** <br/>
